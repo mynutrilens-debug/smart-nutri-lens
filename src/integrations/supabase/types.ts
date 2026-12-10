@@ -22,6 +22,7 @@ export type Database = {
           kind: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -42,21 +43,22 @@ export type Database = {
         Row: {
           event_id: string
           event_type: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at: string
           provider_subscription_id: string | null
         }
+        ComputedFields: never
         Insert: {
           event_id: string
           event_type: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at?: string
           provider_subscription_id?: string | null
         }
         Update: {
           event_id?: string
           event_type?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           processed_at?: string
           provider_subscription_id?: string | null
         }
@@ -70,6 +72,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -101,6 +104,7 @@ export type Database = {
           protein_g: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           calories?: number
           carbs_g?: number
@@ -152,6 +156,7 @@ export type Database = {
           weight_kg: number | null
           workouts_count: number | null
         }
+        ComputedFields: never
         Insert: {
           active_minutes?: number | null
           avg_heart_rate?: number | null
@@ -205,6 +210,7 @@ export type Database = {
           url: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -248,6 +254,7 @@ export type Database = {
           workout_at: string
           workout_enabled: boolean
         }
+        ComputedFields: never
         Insert: {
           breakfast_at?: string
           created_at?: string
@@ -309,6 +316,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           billing_reason?: string | null
@@ -390,6 +398,7 @@ export type Database = {
           weight_kg: number | null
           workout_habit: string | null
         }
+        ComputedFields: never
         Insert: {
           active_minutes_today?: number | null
           activity_level?: string | null
@@ -486,6 +495,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -516,6 +526,7 @@ export type Database = {
           squad_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           display_name?: string | null
           id?: string
@@ -557,6 +568,7 @@ export type Database = {
           user_id: string
           xp_bonus: number
         }
+        ComputedFields: never
         Insert: {
           awarded_at?: string
           badge?: string | null
@@ -608,6 +620,7 @@ export type Database = {
           starts_at: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           challenge_type?: Database["public"]["Enums"]["squad_challenge_type"]
           code: string
@@ -674,6 +687,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_paid?: number | null
           cancel_at_period_end?: boolean
@@ -745,6 +759,7 @@ export type Database = {
           user_id: string
           weight_kg: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           logged_at?: string
@@ -773,6 +788,7 @@ export type Database = {
           user_id: string
           workout_type: string
         }
+        ComputedFields: never
         Insert: {
           calories_burned?: number
           created_at?: string
